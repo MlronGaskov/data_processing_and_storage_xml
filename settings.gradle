@@ -1,0 +1,5 @@
+rootProject.name = 'data_processing_and_storage_xml'
+
+include 'X1'
+include 'X2'
+include 'X3'
